@@ -11,7 +11,7 @@
 
 ---------
 
-## Day 1
+### Day 1
 
 — Date: __________
 
@@ -34,7 +34,7 @@ The measurements, what comes next is the track.
 
 ---------
 
-## Day 2
+### Day 2
 
 — Date: __________
 
@@ -58,7 +58,7 @@ The measurements, what comes next is the track.
 what comes next?
 
 
-## Day 3
+### Day 3
 — Date: __________
 
 ### 1. What was your goal or plan for today?
@@ -76,7 +76,7 @@ what comes next?
 ### 5. What did you learn, and what class?
 
 ---------
-##Day 4
+###Day 4
 
 — Date: __________
 
@@ -95,7 +95,7 @@ what comes next?
 
 ---------
 
-##Day 5
+###Day 5
 
 — Date: Nov 13
 
