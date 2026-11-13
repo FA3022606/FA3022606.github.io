@@ -97,20 +97,25 @@ what comes next?
 
 ##Day 5
 
-— Date: __________
+— Date: Nov 13
 
-### 1. What was your goal or plan for today?
+Cardboard measurement length: 10 m
+                      width: 10 m
+                      
+Robot measurement length: 33 cm
+                  width: 27 cm
 
+length scale: 33:10
+width scale: 27:10
 
-### 2. What did you work on today?
+Smallest width of the model racetrack: 225.6 m
+Apply scale: 1760 cm
+Convert to cm + 1760 cm
 
+Reflection: What did you learn today.
+I learned about scale drawings, photos, scale-diagrams, and measurements.
 
-### 3. What tests or experiments did you perform?
-
-### 4. What challenges did you encounter?
-
-
-### 5. What did you learn, and what class?
-
+anything else you did if there was extra time
+I watched a video of scale drawings.
 ---------
 
