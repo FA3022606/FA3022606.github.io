@@ -5,7 +5,10 @@
 - [Day 2](#day-2)
 - [Day 3](#day-3)
 - [Day 4](#day-4)
-- [Day 4](#day-5)
+- [Day 5](#day-5)
+- [Day 6](#day-6)
+- [Day 7](#day-7)
+
 
 **Instructions:** Document your work each class. Use the guiding questions and examples that apply to what you did that day. Include pictures, sketches, measurements, or screenshots when helpful.
 
@@ -119,3 +122,40 @@ anything else you did if there was extra time
 I watched a video of scale drawings.
 ---------
 
+###Day 6
+
+— Date: __________
+
+
+
+### 2. What did you work on today?
+
+
+### 3. What tests or experiments did you perform?
+
+
+### 4. What challenges did you encounter?
+
+
+### 5. What did you learn, and what class?
+
+---------
+
+###Day 7
+
+— Date: __________
+
+
+
+### 2. What did you work on today?
+
+
+### 3. What tests or experiments did you perform?
+
+
+### 4. What challenges did you encounter?
+
+
+### 5. What did you learn, and what class?
+
+---------
