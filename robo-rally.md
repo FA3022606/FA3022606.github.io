@@ -2,7 +2,7 @@
 # Part 1: The Build Process
 Describe how your team went from a blank table to a working robot. Write 1–2 paragraphs that answer these questions:
 
-What was the goal of Robo Rally, and what did your team decide mattered most for your robot (speed, accuracy, reliability, something else)? Why?
+What was the goal of Robo-Rally, and what did your team decide mattered most for your robot (speed, accuracy, reliability, something else)? Why?
 
 Describe your robot's design. What drivetrain, wheels, sensors, and attachments did you use, and why did you choose them over other options?
 
