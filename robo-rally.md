@@ -48,7 +48,7 @@ What did you notice about the other team's robot? Name one thing they did better
 
 Did the competition conditions (the field surface, other robots, the pressure of racing) change how your robot behaved compared with testing?
 
-### Answer: We used someone else's car, 
+### Answer: We used someone else's car, we finished in 12 seconds with a score of 1-1. Its not our robot, the other teams robot was very tall and lanky, and the other robot was legit falling apart. The obstacles affected how our robot would maneuver, whereas the taller robots just rolled over them.
 
 # Part 4: What You Would Improve
 Imagine you get a second attempt. Write 1–2 paragraphs that answer these questions:
@@ -63,6 +63,8 @@ What would you do differently in how you planned or managed your time, apart fro
 
 Is there an idea from the other team's robot that you would borrow? Explain how you would adapt it.
 
+### Answer: Make our robot, lighter, taller and more organized. Most likely I would change the overall structure, because it started becoming messy at the end. If it could drive over obstacles, I'd measure the time it takes to lap. We would manage our time better by building faster, and I'm borrowing the fact their tall robot just waltzed over the obstacle.
+
 Part 5: Teamwork and Your Contribution
 This part is written by you alone, even though you worked with a team. Write 1 paragraph that answers these questions:
 
@@ -76,7 +78,7 @@ What is one thing a teammate did that helped the team succeed?
 
 What would you do differently as a teammate next time, such as communicating more, sharing tasks, or asking for help sooner?
 
-### Answer:
+### Answer: My role was definitely the mediator and building-blocks finder, me and Adrian found the items needed to build with me finding a majority of it. With Kevin and Kennedy as the builders. It worked well enough, our team had several small arguments where I was the one to break it up and find compromise. Kevin helped in building a lot of the robot. Id try to do more building. 
 
 <img width="607" height="484" alt="image" src="https://github.com/user-attachments/assets/5e74567c-da49-47ae-8e68-1a51e0124897" />
 
