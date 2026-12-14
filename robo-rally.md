@@ -81,3 +81,5 @@ What would you do differently as a teammate next time, such as communicating mor
 <img width="607" height="484" alt="image" src="https://github.com/user-attachments/assets/5e74567c-da49-47ae-8e68-1a51e0124897" />
 
 <img width="322" height="410" alt="image" src="https://github.com/user-attachments/assets/d04e9005-3d07-44ff-91ad-cb94abe73e59" />
+
+<img width="322" height="342" alt="image" src="https://github.com/user-attachments/assets/46ca1c40-c54c-4b51-83c1-c7e6c85aa9c1" />
