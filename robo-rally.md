@@ -48,7 +48,7 @@ What did you notice about the other team's robot? Name one thing they did better
 
 Did the competition conditions (the field surface, other robots, the pressure of racing) change how your robot behaved compared with testing?
 
-### Answer: 
+### Answer: We used someone else's car, 
 
 # Part 4: What You Would Improve
 Imagine you get a second attempt. Write 1–2 paragraphs that answer these questions:
@@ -77,3 +77,6 @@ What is one thing a teammate did that helped the team succeed?
 What would you do differently as a teammate next time, such as communicating more, sharing tasks, or asking for help sooner?
 
 ### Answer:
+
+<img width="607" height="484" alt="image" src="https://github.com/user-attachments/assets/5e74567c-da49-47ae-8e68-1a51e0124897" />
+
