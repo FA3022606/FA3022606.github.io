@@ -14,6 +14,10 @@ What was the biggest problem you ran into while building or programming, and how
 
 How did you test your robot before race day? What did your tests tell you?
 
+### Answer: 
+
+### To build a stable robot, so therefore we used several metal pieces to complete our robot. And our design was pretty standard, we just followed the instructions closely. We programmed a controller, so that it would operate with not just our controls but alongside the robot as well. The things that would hold our robot-brain in place didn't work out, so instead we just kind wedged it in there. Our robot  wouldn't work nor drive, we found out it was due to the battery so we replaced it. We couldn't test our robot, because it got dismantled limb by limb.
+
 # Part 2: What You Learned
 Explain what this project taught you, using examples from your own robot. Write 1–2 paragraphs that answer these questions:
 
@@ -22,9 +26,12 @@ What did you learn about building and design? Point to a specific concept, such 
 What did you learn about programming? Point to a specific skill, such as loops, conditionals, sensor feedback, or motor control, and explain how you used it.
 
 What did you learn about troubleshooting? Describe how you figured out what was wrong when your robot did not do what you expected.
+
 What is one thing you can do now that you could not do before this project?
 
 What surprised you? Describe something that did not work the way you predicted, and what you learned from it.
+
+### Answer: The project taught me about friction and structural strength, as we didn't want our robot to fall in pieces in a trial run. I learned how to synchronize the controller to the robot, which took a while. Trouble-shooting is mad useful, because it lets me fix problems, problems I wouldn't be able to see. I probably couldn't build a robot before, but now I know for certain I can. Our robot was dismantled, we couldn't even predict what went wrong. We learned to protect our treasure from these pesky treasure hunting pirates from plundering our loot.
 
 # Part 3: Race Day
 Tell the story of your race against the other team, and use evidence rather than opinion. Write 1–2 paragraphs that answer these questions:
@@ -40,6 +47,8 @@ If something went right, what design or programming choice made the difference?
 What did you notice about the other team's robot? Name one thing they did better than you, and one thing you did better than them.
 
 Did the competition conditions (the field surface, other robots, the pressure of racing) change how your robot behaved compared with testing?
+
+### Answer: 
 
 # Part 4: What You Would Improve
 Imagine you get a second attempt. Write 1–2 paragraphs that answer these questions:
@@ -66,3 +75,5 @@ Describe one disagreement or setback your team faced and how you handled it.
 What is one thing a teammate did that helped the team succeed?
 
 What would you do differently as a teammate next time, such as communicating more, sharing tasks, or asking for help sooner?
+
+### Answer:
